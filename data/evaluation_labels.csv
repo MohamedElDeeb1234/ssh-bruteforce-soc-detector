@@ -1,0 +1,22 @@
+scenario_id,scenario,rule_id,source_ip,username,is_malicious,baseline_expected,notes
+S01,Normal successful logins,ANY,192.0.2.21,,0,0,alice public-key logins must never alert
+S01,Normal successful logins,ANY,2001:db8:10::5,,0,0,carol IPv6 logins must never alert
+S02,Occasional failed password,R1,198.51.100.7,bob,0,0,One typo followed by success
+S02,Occasional failed password,R2,198.51.100.7,bob,0,0,1 failure is below the 3-failure success-correlation minimum
+S03,Repeated failures from one IP,R1,203.0.113.50,root,1,1,12 failures against root in ~3 minutes (includes 'message repeated 3 times')
+S03,Repeated failures from one IP,R2,203.0.113.50,root,0,0,No successful login followed
+S04,Invalid username attempts,R4,198.51.100.23,,1,1,Two non-existent users (test and ftpuser) within 5 minutes
+S04,Invalid username attempts,IN1,198.51.100.23,,0,0,Only 2 usernames - below spraying threshold
+S05,Multi-stage attack with success,R1,203.0.113.77,deploy,1,1,8 failures against deploy within 3 minutes
+S05,Multi-stage attack with success,R2,203.0.113.77,deploy,1,1,Accepted password for deploy after 8 failures - escalated
+S05,Multi-stage attack with success,IN1,203.0.113.77,,1,1,5 usernames (root admin oracle postgres deploy) from one IP
+S05,Multi-stage attack with success,R4,203.0.113.77,,1,1,oracle and postgres do not exist
+S06,Password spraying,IN1,192.0.2.10,,1,1,6 usernames with one attempt each in 3 minutes
+S06,Password spraying,R1,192.0.2.10,,0,0,No single username exceeds the per-account threshold - why IN1 is needed
+S06,Password spraying,R4,192.0.2.10,,1,1,guest student and test do not exist
+S07,Distributed brute force,IN2,,admin,1,1,5 documentation IPs x 3 failures against admin within 13 minutes
+S07,Distributed brute force,R1,198.51.100.15,admin,0,0,Each IP stays at 3 failures - per-IP rule cannot see the attack
+S08,Normal activity,ANY,192.0.2.40,,0,0,dave: 2 failures then success - below every threshold
+S09,Low-and-slow failures outside window,R1,198.51.100.99,backup,1,0,"6 failures split 90 minutes apart; baseline 10-minute window misses it (known missed detection, widen window in the Lab)"
+S10,Benign administrator lock-out,R1,192.0.2.60,erin,0,1,Legitimate admin mistyped 5 times - expected false positive at baseline
+S10,Benign administrator lock-out,R2,192.0.2.60,erin,0,1,Same benign event also triggers success-after-failures - expected false positive

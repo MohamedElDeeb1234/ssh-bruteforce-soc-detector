@@ -1,0 +1,13 @@
+entity,rule_id,alert_type,baseline_alerts,baseline_score,baseline_severity,adjusted_alerts,adjusted_score,adjusted_severity,change
+192.0.2.10,IN1,Possible Password Spraying,1,33.0,Medium,1,33,Medium,Unchanged
+203.0.113.77,IN1,Possible Password Spraying,1,81.0,Critical,1,81,Critical,Unchanged
+admin,IN2,Possible Distributed Brute Force,1,39.0,Medium,1,39,Medium,Unchanged
+192.0.2.60|erin,R1,Repeated Failed Authentication,1,50.0,High,1,50,High,Unchanged
+198.51.100.99|backup,R1,Repeated Failed Authentication,0,,'-,1,8,Low,New
+203.0.113.50|root,R1,Repeated Failed Authentication,1,26.0,Medium,1,26,Medium,Unchanged
+203.0.113.77|deploy,R1,Repeated Failed Authentication,1,61.0,High,1,61,High,Unchanged
+192.0.2.60|erin,R2,Successful Login After Repeated Failures,1,50.0,High,1,50,High,Unchanged
+203.0.113.77|deploy,R2,Successful Login After Repeated Failures,1,60.0,High,1,60,High,Unchanged
+192.0.2.10,R4,Invalid Username Attempts,1,20.0,Low,1,20,Low,Unchanged
+198.51.100.23,R4,Invalid Username Attempts,1,8.0,Low,1,8,Low,Unchanged
+203.0.113.77,R4,Invalid Username Attempts,1,53.0,High,1,53,High,Unchanged

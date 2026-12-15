@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+database/*.db
+database/*.db-journal
+!database/.gitkeep
+.DS_Store
+.claude/

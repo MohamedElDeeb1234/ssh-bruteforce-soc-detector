@@ -1,0 +1,87 @@
+Mar 10 07:55:01 srv-lab01 CRON[3101]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Mar 10 07:58:12 srv-lab01 sshd[4007]: Accepted publickey for alice from 192.0.2.21 port 40013 ssh2: ED25519 SHA256:Xk3exampleFingerprintOnlyForTesting0000000
+Mar 10 07:58:12 srv-lab01 sshd[4100]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+Mar 10 08:05:40 srv-lab01 sshd[4014]: Accepted password for bob from 198.51.100.7 port 40026 ssh2
+Mar 10 08:11:02 srv-lab01 sshd[4021]: Accepted password for carol from 2001:db8:10::5 port 40039 ssh2
+Mar 10 08:15:20 srv-lab01 sshd[4028]: Failed password for bob from 198.51.100.7 port 40052 ssh2
+Mar 10 08:15:31 srv-lab01 sshd[4035]: Accepted password for bob from 198.51.100.7 port 40065 ssh2
+Mar 10 09:00:05 srv-lab01 sshd[4042]: Failed password for root from 203.0.113.77 port 40078 ssh2
+Mar 10 09:00:21 srv-lab01 sshd[4049]: Failed password for admin from 203.0.113.77 port 40091 ssh2
+Mar 10 09:00:40 srv-lab01 sshd[4056]: Invalid user oracle from 203.0.113.77 port 40104
+Mar 10 09:00:40 srv-lab01 sshd[4056]: Failed password for invalid user oracle from 203.0.113.77 port 40104 ssh2
+Mar 10 09:01:02 srv-lab01 sshd[4063]: Invalid user postgres from 203.0.113.77 port 40117
+Mar 10 09:01:02 srv-lab01 sshd[4063]: Failed password for invalid user postgres from 203.0.113.77 port 40117 ssh2
+Mar 10 09:01:30 srv-lab01 sshd[4070]: Failed password for deploy from 203.0.113.77 port 40130 ssh2
+Mar 10 09:02:00 srv-lab01 sshd[4077]: Failed password for deploy from 203.0.113.77 port 40143 ssh2
+Mar 10 09:02:15 srv-lab01 sshd[4084]: Failed password for deploy from 203.0.113.77 port 40156 ssh2
+Mar 10 09:02:31 srv-lab01 sshd[4091]: Failed password for deploy from 203.0.113.77 port 40169 ssh2
+Mar 10 09:02:48 srv-lab01 sshd[4098]: message repeated 2 times: [ Failed password for deploy from 203.0.113.77 port 40182 ssh2]
+Mar 10 09:03:30 srv-lab01 sshd[4105]: Failed password for deploy from 203.0.113.77 port 40195 ssh2
+Mar 10 09:03:52 srv-lab01 sshd[4112]: Failed password for deploy from 203.0.113.77 port 40208 ssh2
+Mar 10 09:04:30 srv-lab01 sshd[4119]: Accepted password for deploy from 203.0.113.77 port 40221 ssh2
+Mar 10 09:04:30 srv-lab01 sshd[4126]: pam_unix(sshd:session): session opened for user deploy(uid=1005) by (uid=0)
+Mar 10 10:20:01 srv-lab01 sshd[4133]: Failed password for root from 203.0.113.50 port 40234 ssh2
+Mar 10 10:20:14 srv-lab01 sshd[4140]: Failed password for root from 203.0.113.50 port 40247 ssh2
+Mar 10 10:20:30 srv-lab01 sshd[4147]: Failed password for root from 203.0.113.50 port 40260 ssh2
+Mar 10 10:20:47 srv-lab01 sshd[4154]: Failed password for root from 203.0.113.50 port 40273 ssh2
+Mar 10 10:21:05 srv-lab01 sshd[4161]: Failed password for root from 203.0.113.50 port 40286 ssh2
+Mar 10 10:21:22 srv-lab01 sshd[4168]: Failed password for root from 203.0.113.50 port 40299 ssh2
+Mar 10 10:21:40 srv-lab01 sshd[4175]: Failed password for root from 203.0.113.50 port 40312 ssh2
+Mar 10 10:22:03 srv-lab01 sshd[4182]: Failed password for root from 203.0.113.50 port 40325 ssh2
+Mar 10 10:22:30 srv-lab01 sshd[4189]: Failed password for root from 203.0.113.50 port 40338 ssh2
+Mar 10 10:23:10 srv-lab01 sshd[4196]: message repeated 3 times: [ Failed password for root from 203.0.113.50 port 40351 ssh2]
+Mar 10 10:23:30 srv-lab01 sshd[4203]: Disconnecting authenticating user root 203.0.113.50 port 40364: Too many authentication failures [preauth]
+Mar 10 11:30:12 srv-lab01 sshd[4210]: Invalid user test from 198.51.100.23 port 40377
+Mar 10 11:30:12 srv-lab01 sshd[4210]: Failed password for invalid user test from 198.51.100.23 port 40377 ssh2
+Mar 10 11:34:40 srv-lab01 sshd[4217]: Invalid user ftpuser from 198.51.100.23 port 40390
+Mar 10 11:34:40 srv-lab01 sshd[4217]: Failed password for invalid user ftpuser from 198.51.100.23 port 40390 ssh2
+Mar 10 11:34:41 srv-lab01 sshd[4224]: Connection closed by invalid user ftpuser 198.51.100.23 port 41999 [preauth]
+Mar 10 13:00:02 srv-lab01 sshd[4231]: Failed password for admin from 192.0.2.10 port 40403 ssh2
+Mar 10 13:00:40 srv-lab01 sshd[4238]: Failed password for root from 192.0.2.10 port 40416 ssh2
+Mar 10 13:01:15 srv-lab01 sshd[4245]: Invalid user guest from 192.0.2.10 port 40429
+Mar 10 13:01:15 srv-lab01 sshd[4245]: Failed password for invalid user guest from 192.0.2.10 port 40429 ssh2
+Mar 10 13:01:50 srv-lab01 sshd[4252]: Invalid user student from 192.0.2.10 port 40442
+Mar 10 13:01:50 srv-lab01 sshd[4252]: Failed password for invalid user student from 192.0.2.10 port 40442 ssh2
+Mar 10 13:02:30 srv-lab01 sshd[4259]: Failed password for developer from 192.0.2.10 port 40455 ssh2
+Mar 10 13:03:05 srv-lab01 sshd[4266]: Invalid user test from 192.0.2.10 port 40468
+Mar 10 13:03:05 srv-lab01 sshd[4266]: Failed password for invalid user test from 192.0.2.10 port 40468 ssh2
+Mar 10 14:00:00 srv-lab01 sshd[4273]: Failed password for admin from 198.51.100.15 port 40481 ssh2
+Mar 10 14:00:11 srv-lab01 sshd[4280]: Failed password for admin from 203.0.113.20 port 40494 ssh2
+Mar 10 14:00:22 srv-lab01 sshd[4287]: Failed password for admin from 192.0.2.30 port 40507 ssh2
+Mar 10 14:00:33 srv-lab01 sshd[4294]: Failed password for admin from 2001:db8:bad::20 port 40520 ssh2
+Mar 10 14:00:44 srv-lab01 sshd[4301]: Failed password for admin from 198.51.100.61 port 40533 ssh2
+Mar 10 14:06:00 srv-lab01 sshd[4308]: Failed password for admin from 198.51.100.15 port 40546 ssh2
+Mar 10 14:06:11 srv-lab01 sshd[4315]: Failed password for admin from 203.0.113.20 port 40559 ssh2
+Mar 10 14:06:22 srv-lab01 sshd[4322]: Failed password for admin from 192.0.2.30 port 40572 ssh2
+Mar 10 14:06:33 srv-lab01 sshd[4329]: Failed password for admin from 2001:db8:bad::20 port 40585 ssh2
+Mar 10 14:06:44 srv-lab01 sshd[4336]: Failed password for admin from 198.51.100.61 port 40598 ssh2
+Mar 10 14:12:00 srv-lab01 sshd[4343]: Failed password for admin from 198.51.100.15 port 40611 ssh2
+Mar 10 14:12:11 srv-lab01 sshd[4350]: Failed password for admin from 203.0.113.20 port 40624 ssh2
+Mar 10 14:12:22 srv-lab01 sshd[4357]: Failed password for admin from 192.0.2.30 port 40637 ssh2
+Mar 10 14:12:33 srv-lab01 sshd[4364]: Failed password for admin from 2001:db8:bad::20 port 40650 ssh2
+Mar 10 14:12:44 srv-lab01 sshd[4371]: Failed password for admin from 198.51.100.61 port 40663 ssh2
+Mar 10 15:10:05 srv-lab01 sshd[4378]: Failed password for dave from 192.0.2.40 port 40676 ssh2
+Mar 10 15:10:20 srv-lab01 sshd[4385]: Failed password for dave from 192.0.2.40 port 40689 ssh2
+Mar 10 15:10:41 srv-lab01 sshd[4392]: Accepted password for dave from 192.0.2.40 port 40702 ssh2
+Mar 10 15:30:00 srv-lab01 sshd[4399]: Accepted publickey for alice from 192.0.2.21 port 40715 ssh2: ED25519 SHA256:Xk3exampleFingerprintOnlyForTesting0000000
+Mar 10 15:45:00 srv-lab01 sudo:     alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Mar 10 16:00:00 srv-lab01 sshd[4406]: Failed password for backup from 198.51.100.99 port 40728 ssh2
+Mar 10 16:02:00 srv-lab01 sshd[4413]: Failed password for backup from 198.51.100.99 port 40741 ssh2
+Mar 10 16:04:00 srv-lab01 sshd[4420]: Failed password for backup from 198.51.100.99 port 40754 ssh2
+Mar 10 17:30:00 srv-lab01 sshd[4427]: Failed password for backup from 198.51.100.99 port 40767 ssh2
+Mar 10 17:32:00 srv-lab01 sshd[4434]: Failed password for backup from 198.51.100.99 port 40780 ssh2
+Mar 10 17:34:00 srv-lab01 sshd[4441]: Failed password for backup from 198.51.100.99 port 40793 ssh2
+Mar 10 18:00:05 srv-lab01 sshd[4448]: Failed password for erin from 192.0.2.60 port 40806 ssh2
+Mar 10 18:00:30 srv-lab01 sshd[4455]: Failed password for erin from 192.0.2.60 port 40819 ssh2
+Mar 10 18:00:58 srv-lab01 sshd[4462]: Failed password for erin from 192.0.2.60 port 40832 ssh2
+Mar 10 18:01:25 srv-lab01 sshd[4469]: Failed password for erin from 192.0.2.60 port 40845 ssh2
+Mar 10 18:01:50 srv-lab01 sshd[4476]: Failed password for erin from 192.0.2.60 port 40858 ssh2
+Mar 10 18:03:02 srv-lab01 sshd[4483]: Accepted password for erin from 192.0.2.60 port 40871 ssh2
+Mar 10 19:00:00 srv-lab01 sshd[5000]: Failed password for root from 999.10.10.10 port 22 ssh2
+Mar 10 19:00:05 srv-lab01 sshd[5001]: Failed password for admin from 192.0.2.
+Foo 32 25:61:00 srv-lab01 sshd[5002]: Accepted password for bob from 198.51.100.7 port 50000 ssh2
+this line is not a syslog record at all
+Mar 10 19:00:20 srv-lab01 sshd[5003]: Accepted password for
+<<binary garbage ¿¿¿>>
+Mar 11 00:05:10 srv-lab01 sshd[4490]: Received disconnect from 198.51.100.7 port 51200:11: disconnected by user
+Mar 11 00:06:00 srv-lab01 sshd[4497]: Accepted password for carol from 2001:db8:10::5 port 40884 ssh2
