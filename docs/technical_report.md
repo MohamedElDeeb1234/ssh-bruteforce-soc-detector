@@ -6,12 +6,12 @@
 | **Project number** | Project 6 |
 | **Course** | CyberOps – Year Two Cybersecurity |
 | **Institution** | University of East London – European Universities in Egypt |
-| **Team members** | `[Mohamed Hazem El Deeb - ID: 25104355]`, `[Ammar Adham Tharwat Ahmed – ID: 25102850]`, `[Fares Karim Ragaee – ID:25104456]`, `[adham mahmoud – ID:24101182]`, `[Aly wael taha – ID:24100427]``[Mohamed Emadeldin Elyan – ID:24102314]` |
-| **Instructor** | `[Instructor name]` |
-| **Submission date** | `[DD Month YYYY]` |
+| **Team members** | `[Mohamed Hazem El Deeb - ID: 25104355]`, `[Ammar Adham Tharwat Ahmed – ID: 25102850]`, `[Fares Karim Ragaee – ID:25104456]`, `[Adham Mahmoud – ID:24101182]`, `[Aly wael taha – ID:24100427]``[Mohamed Emadeldin Elyan – ID:24102314]` |
+| **Instructor** | `[Dr Mahmoud ElTAYEB]` |
+| **Submission date** | `[02 JAN 2027]` |
 | **Software version** | 1.0.0 |
 
-> Placeholders in `[brackets]` must be completed by the team. Do not add names of people who did not contribute.
+
 
 ---
 
