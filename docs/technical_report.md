@@ -6,7 +6,7 @@
 | **Project number** | Project 6 |
 | **Course** | CyberOps – Year Two Cybersecurity |
 | **Institution** | University of East London – European Universities in Egypt |
-| **Team members** | `[Student 1 full name – ID]`, `[Student 2 full name – ID]`, `[Student 3 full name – ID]`, `[Student 4 full name – ID]`, `[Student 5 full name – ID]` |
+| **Team members** | `[Mohamed Hazem El Deeb - ID: 25104355]`, `[Ammar Adham Tharwat Ahmed – ID: 25102850]`, `[Fares Karim Ragaee – ID:25104456]`, `[adham mahmoud – ID:24101182]`, `[Aly wael taha – ID:24100427]``[Mohamed Emadeldin Elyan – ID:24102314]` |
 | **Instructor** | `[Instructor name]` |
 | **Submission date** | `[DD Month YYYY]` |
 | **Software version** | 1.0.0 |
